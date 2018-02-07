@@ -46,4 +46,4 @@ Build the kernel:
 
 Build the device tree:
 
-    $ make socfpga_cyclone5_de1soc.dtb
+    $ make socfpga_cyclone5_platform_1.dtb
